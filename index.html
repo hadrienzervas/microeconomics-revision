@@ -12,6 +12,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Figtree,syst
 h1,h2,h3,h4,p,ul,ol,figure{margin:0 0 .7em}h1,h2{font-weight:800;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}h3{font-size:22px;line-height:1.2}
 a{color:var(--k,var(--a))}.a{--k:var(--a);--f:#2457a6}.b{--k:var(--b);--f:#a84226}.c{--k:var(--c);--f:#1c6e53}
 .band{padding:clamp(28px,4vw,56px) max(4vw,16px)}.band>*{max-width:1160px;margin-inline:auto}
+.eg{display:block;margin-top:7px;padding:8px 12px;border-inline-start:3px solid var(--k,var(--line));color:var(--dim);font-size:.94em;line-height:1.5}.eg b{color:var(--k,inherit)}
 .scroll{overflow-x:auto;margin:0 0 1em}table{border-collapse:collapse;width:100%;font-size:15.5px}th{text-align:start;font-weight:600;color:var(--dim)}th,td{padding:9px 14px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
 button,.btn{font:600 16px Figtree,system-ui,sans-serif;min-height:44px;padding:10px 18px;border-radius:10px;border:1.5px solid var(--k,var(--a));background:none;color:var(--k,var(--a));cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
 :focus-visible{outline:3px solid #ff8f6b;outline-offset:2px}
@@ -80,19 +81,19 @@ summary{cursor:pointer;font-weight:600;color:var(--k,var(--a));min-height:44px;d
 <tbody>
 <tr class="odd">
 <td>Economic cost</td>
-<td>Explicit (accounting) cost + opportunity cost</td>
+<td>Explicit (accounting) cost + opportunity cost<span class="eg"><b>Example</b> Accounting costs 70,000 and a job given up at 50,000: economic cost = 120,000.</span></td>
 </tr>
 <tr class="even">
 <td>Economic profit</td>
-<td>Revenue − economic cost</td>
+<td>Revenue − economic cost<span class="eg"><b>Example</b> Revenue 100,000 − economic cost 120,000 = −20,000.</span></td>
 </tr>
 <tr class="odd">
 <td>Economic rent of an activity</td>
-<td>Value to you − economic cost</td>
+<td>Value to you − economic cost<span class="eg"><b>Example</b> A concert is worth 50 to you. The ticket costs 20 and you miss 15 of pay. Rent = 50 − 35 = 15, so go.</span></td>
 </tr>
 <tr class="even">
 <td>Most you would pay for a ticket</td>
-<td>Value − other costs − opportunity cost</td>
+<td>Value − other costs − opportunity cost<span class="eg"><b>Example</b> Value 60, travel 10, pay missed 15: at most 60 − 10 − 15 = 35.</span></td>
 </tr>
 </tbody>
 </table></div>
@@ -190,27 +191,27 @@ summary{cursor:pointer;font-weight:600;color:var(--k,var(--a));min-height:44px;d
 <tbody>
 <tr class="odd">
 <td>Demand</td>
-<td>QD = a − bP</td>
+<td>QD = a − bP<span class="eg"><b>Example</b> QD = 100 − 2P. At P = 20, QD = 60.</span></td>
 </tr>
 <tr class="even">
 <td>Supply</td>
-<td>QS = c + mP</td>
+<td>QS = c + mP<span class="eg"><b>Example</b> QS = −20 + 4P. At P = 20, QS = 60.</span></td>
 </tr>
 <tr class="odd">
 <td>Equilibrium</td>
-<td>Set QD = QS, solve for P, then plug P back in for Q</td>
+<td>Set QD = QS, solve for P, then plug P back in for Q<span class="eg"><b>Example</b> 100 − 2P = −20 + 4P gives P = 20, then Q = 100 − 40 = 60.</span></td>
 </tr>
 <tr class="even">
 <td>Excess supply</td>
-<td>QS − QD, when P is above equilibrium</td>
+<td>QS − QD, when P is above equilibrium<span class="eg"><b>Example</b> At P = 25: QS = 80, QD = 50, so excess supply = 30.</span></td>
 </tr>
 <tr class="odd">
 <td>Excess demand</td>
-<td>QD − QS, when P is below equilibrium</td>
+<td>QD − QS, when P is below equilibrium<span class="eg"><b>Example</b> At P = 15: QD = 70, QS = 40, so excess demand = 30.</span></td>
 </tr>
 <tr class="even">
 <td>Quantity traded out of equilibrium</td>
-<td>The smaller of QD and QS (short side)</td>
+<td>The smaller of QD and QS (short side)<span class="eg"><b>Example</b> At P = 15, only 40 is traded (supply is smaller). At P = 25, only 50 (demand is smaller).</span></td>
 </tr>
 </tbody>
 </table></div>
@@ -359,27 +360,27 @@ summary{cursor:pointer;font-weight:600;color:var(--k,var(--a));min-height:44px;d
 <tbody>
 <tr class="odd">
 <td>General</td>
-<td>(% change in Q) / (% change in the other variable)</td>
+<td>(% change in Q) / (% change in the other variable)<span class="eg"><b>Example</b> Price rises 10% and quantity falls 5%: −5/10 = −0.5, inelastic.</span></td>
 </tr>
 <tr class="even">
 <td>Between two points (course convention)</td>
-<td>((Q1 − Q0)/Q0) / ((P1 − P0)/P0)</td>
+<td>((Q1 − Q0)/Q0) / ((P1 − P0)/P0)<span class="eg"><b>Example</b> P goes from 20 to 22, Q from 60 to 56: (−4/60) / (2/20) = −0.067/0.10 = −0.67.</span></td>
 </tr>
 <tr class="odd">
 <td>At a point, demand QD = a − bP</td>
-<td>−b × P/Q</td>
+<td>−b × P/Q<span class="eg"><b>Example</b> QD = 100 − 2P at P = 20, Q = 60: −2 × 20/60 = −0.67.</span></td>
 </tr>
 <tr class="even">
 <td>At a point, supply QS = c + mP</td>
-<td>m × P/Q</td>
+<td>m × P/Q<span class="eg"><b>Example</b> QS = −20 + 4P at P = 20, Q = 60: 4 × 20/60 = 1.33.</span></td>
 </tr>
 <tr class="odd">
 <td>Cross-price</td>
-<td>(coefficient on the other price) × Py/Qx</td>
+<td>(coefficient on the other price) × Py/Qx<span class="eg"><b>Example</b> Qx = 50 − 2Px + 3Py with Px = Py = 10, so Qx = 60: 3 × 10/60 = +0.5, substitutes.</span></td>
 </tr>
 <tr class="even">
 <td>Income</td>
-<td>(% change in Q) / (% change in R)</td>
+<td>(% change in Q) / (% change in R)<span class="eg"><b>Example</b> Income rises 10% and quantity rises 15%: 15/10 = 1.5, a normal good.</span></td>
 </tr>
 </tbody>
 </table></div>
@@ -539,23 +540,23 @@ summary{cursor:pointer;font-weight:600;color:var(--k,var(--a));min-height:44px;d
 <tbody>
 <tr class="odd">
 <td>Pmax</td>
-<td>Price at which QD = 0</td>
+<td>Price at which QD = 0<span class="eg"><b>Example</b> QD = 100 − 2P = 0 gives Pmax = 50.</span></td>
 </tr>
 <tr class="even">
 <td>Pmin</td>
-<td>Price at which QS = 0</td>
+<td>Price at which QS = 0<span class="eg"><b>Example</b> QS = −20 + 4P = 0 gives Pmin = 5.</span></td>
 </tr>
 <tr class="odd">
 <td>CS</td>
-<td>½ × Q* × (Pmax − P*)</td>
+<td>½ × Q* × (Pmax − P*)<span class="eg"><b>Example</b> Q* = 60, P* = 20: ½ × 60 × (50 − 20) = 900.</span></td>
 </tr>
 <tr class="even">
 <td>PS</td>
-<td>½ × Q* × (P* − Pmin)</td>
+<td>½ × Q* × (P* − Pmin)<span class="eg"><b>Example</b> ½ × 60 × (20 − 5) = 450.</span></td>
 </tr>
 <tr class="odd">
 <td>Deadweight loss (DWL)</td>
-<td>½ × (lost quantity) × (gap between demand and supply at the traded quantity)</td>
+<td>½ × (lost quantity) × (gap between demand and supply at the traded quantity)<span class="eg"><b>Example</b> Quantity falls from 60 to 52. At 52, demand price is 24 and supply price is 18: ½ × 8 × 6 = 24.</span></td>
 </tr>
 </tbody>
 </table></div>
@@ -1130,27 +1131,27 @@ summary{cursor:pointer;font-weight:600;color:var(--k,var(--a));min-height:44px;d
 <tbody>
 <tr class="odd">
 <td>Profit</td>
-<td>π = p × q − TC(q) = q × (p − AC)</td>
+<td>π = p × q − TC(q) = q × (p − AC)<span class="eg"><b>Example</b> TC = 32 + 4q + 2q², p = 24, q = 5: 24 × 5 − 102 = 18. Or 5 × (24 − 20.4) = 18.</span></td>
 </tr>
 <tr class="even">
 <td>Best output</td>
-<td>p = MC(q), with MC rising</td>
+<td>p = MC(q), with MC rising<span class="eg"><b>Example</b> MC = 4 + 4q = 24 gives q = 5.</span></td>
 </tr>
 <tr class="odd">
 <td>Break-even price</td>
-<td>Minimum of AC, where MC = AC</td>
+<td>Minimum of AC, where MC = AC<span class="eg"><b>Example</b> TC = 32 + 4q + 2q²: q = √(32/2) = 4, and MC = 4 + 16 = 20. Break-even price = 20.</span></td>
 </tr>
 <tr class="even">
 <td>Shutdown price</td>
-<td>Minimum of AVC</td>
+<td>Minimum of AVC<span class="eg"><b>Example</b> AVC = 4 + 2q is lowest near q = 0. Shutdown price = 4.</span></td>
 </tr>
 <tr class="odd">
 <td>Market supply</td>
-<td>Q = N × q(p)</td>
+<td>Q = N × q(p)<span class="eg"><b>Example</b> p = 4 + 4q gives q = (p − 4)/4. With 50 firms at p = 24: Q = 50 × 5 = 250.</span></td>
 </tr>
 <tr class="even">
 <td>Number of firms in the long run</td>
-<td>N = QD(p_LR) / q*</td>
+<td>N = QD(p_LR) / q*<span class="eg"><b>Example</b> p = 20, q* = 4, QD = 1,000 − 10P = 800: N = 800/4 = 200.</span></td>
 </tr>
 </tbody>
 </table></div>
@@ -1259,31 +1260,31 @@ summary{cursor:pointer;font-weight:600;color:var(--k,var(--a));min-height:44px;d
 <tbody>
 <tr class="odd">
 <td>Inverse demand</td>
-<td>p = a − bQ</td>
+<td>p = a − bQ<span class="eg"><b>Example</b> Q = 50 − ½p turns into p = 100 − 2Q.</span></td>
 </tr>
 <tr class="even">
 <td>Marginal revenue</td>
-<td>MR = a − 2bQ (same intercept, twice the slope)</td>
+<td>MR = a − 2bQ (same intercept, twice the slope)<span class="eg"><b>Example</b> p = 100 − 2Q gives MR = 100 − 4Q.</span></td>
 </tr>
 <tr class="odd">
 <td>Optimum</td>
-<td>MR = MC gives Qm; demand gives pm</td>
+<td>MR = MC gives Qm; demand gives pm<span class="eg"><b>Example</b> MC = 20: 100 − 4Q = 20 gives Qm = 20, then pm = 100 − 40 = 60.</span></td>
 </tr>
 <tr class="even">
 <td>Profit</td>
-<td>π = Qm × (pm − AC)</td>
+<td>π = Qm × (pm − AC)<span class="eg"><b>Example</b> AC = 20: 20 × (60 − 20) = 800.</span></td>
 </tr>
 <tr class="odd">
 <td>Lerner index</td>
-<td>(p − MC) / p = 1 / (elasticity in absolute value)</td>
+<td>(p − MC) / p = 1 / (elasticity in absolute value)<span class="eg"><b>Example</b> (60 − 20)/60 = 0.67 = 1/1.5.</span></td>
 </tr>
 <tr class="even">
 <td>Efficient output</td>
-<td>p = MC</td>
+<td>p = MC<span class="eg"><b>Example</b> 100 − 2Q = 20 gives Qpc = 40.</span></td>
 </tr>
 <tr class="odd">
 <td>Deadweight loss</td>
-<td>½ × (Qpc − Qm) × (pm − MC at Qm)</td>
+<td>½ × (Qpc − Qm) × (pm − MC at Qm)<span class="eg"><b>Example</b> ½ × (40 − 20) × (60 − 20) = 400.</span></td>
 </tr>
 </tbody>
 </table></div>
@@ -1737,35 +1738,35 @@ summary{cursor:pointer;font-weight:600;color:var(--k,var(--a));min-height:44px;d
 <tbody>
 <tr class="odd">
 <td>Private marginal cost</td>
-<td>Inverse supply</td>
+<td>Inverse supply<span class="eg"><b>Example</b> Supply Q = P − 20 gives PMC = 20 + Q.</span></td>
 </tr>
 <tr class="even">
 <td>Private marginal benefit</td>
-<td>Inverse demand</td>
+<td>Inverse demand<span class="eg"><b>Example</b> Demand Q = 100 − P gives PMB = 100 − Q.</span></td>
 </tr>
 <tr class="odd">
 <td>Social marginal cost</td>
-<td>SMC = PMC + external cost</td>
+<td>SMC = PMC + external cost<span class="eg"><b>Example</b> External cost 20: SMC = 20 + Q + 20 = 40 + Q.</span></td>
 </tr>
 <tr class="even">
 <td>Social marginal benefit</td>
-<td>SMB = PMB + external benefit</td>
+<td>SMB = PMB + external benefit<span class="eg"><b>Example</b> External benefit 10 (another case): SMB = 100 − Q + 10 = 110 − Q.</span></td>
 </tr>
 <tr class="odd">
 <td>Social optimum</td>
-<td>SMB = SMC</td>
+<td>SMB = SMC<span class="eg"><b>Example</b> With the external cost: 100 − Q = 40 + Q gives Q = 30. The market gives 40.</span></td>
 </tr>
 <tr class="even">
 <td>Optimal tax</td>
-<td>SMC − PMC at the optimum = external cost</td>
+<td>SMC − PMC at the optimum = external cost<span class="eg"><b>Example</b> At Q = 30: SMC 70 − PMC 50 = 20.</span></td>
 </tr>
 <tr class="odd">
 <td>Optimal subsidy</td>
-<td>SMB − PMB at the optimum = external benefit</td>
+<td>SMB − PMB at the optimum = external benefit<span class="eg"><b>Example</b> With the external benefit: 110 − Q = 20 + Q gives Q = 45. There, SMB 65 − PMB 55 = 10.</span></td>
 </tr>
 <tr class="even">
 <td>Deadweight loss without a policy</td>
-<td>½ × (distance between Q market and Q optimum) × (external cost or benefit)</td>
+<td>½ × (distance between Q market and Q optimum) × (external cost or benefit)<span class="eg"><b>Example</b> External cost: ½ × (40 − 30) × 20 = 100. External benefit: ½ × (45 − 40) × 10 = 25.</span></td>
 </tr>
 </tbody>
 </table></div>
@@ -2072,27 +2073,27 @@ summary{cursor:pointer;font-weight:600;color:var(--k,var(--a));min-height:44px;d
 <tbody>
 <tr class="odd">
 <td>Expected value</td>
-<td>EV = p1 × x1 + p2 × x2 + …</td>
+<td>EV = p1 × x1 + p2 × x2 + …<span class="eg"><b>Example</b> 50% chance of 100, 50% chance of 36: 50 + 18 = 68.</span></td>
 </tr>
 <tr class="even">
 <td>Expected utility</td>
-<td>EU = p1 × U(x1) + p2 × U(x2) + …</td>
+<td>EU = p1 × U(x1) + p2 × U(x2) + …<span class="eg"><b>Example</b> U = √w: ½ × 10 + ½ × 6 = 8.</span></td>
 </tr>
 <tr class="odd">
 <td>Certainty equivalent</td>
-<td>Solve U(CE) = EU</td>
+<td>Solve U(CE) = EU<span class="eg"><b>Example</b> √CE = 8 gives CE = 64.</span></td>
 </tr>
 <tr class="even">
 <td>Risk premium</td>
-<td>EV − CE</td>
+<td>EV − CE<span class="eg"><b>Example</b> 68 − 64 = 4.</span></td>
 </tr>
 <tr class="odd">
 <td>Fair insurance premium</td>
-<td>Probability of loss × loss</td>
+<td>Probability of loss × loss<span class="eg"><b>Example</b> Wealth 100, 50% risk of losing 64: ½ × 64 = 32.</span></td>
 </tr>
 <tr class="even">
 <td>Highest premium accepted (full cover)</td>
-<td>Wealth without loss − CE</td>
+<td>Wealth without loss − CE<span class="eg"><b>Example</b> 100 − 64 = 36, which is the fair premium 32 + risk premium 4.</span></td>
 </tr>
 </tbody>
 </table></div>
@@ -2170,7 +2171,7 @@ summary{cursor:pointer;font-weight:600;color:var(--k,var(--a));min-height:44px;d
 </div>
 <nav class="pn" aria-label="Chapters"><a href="#ch-11">Previous: Public goods</a><a class="go" href="#quiz">Take the quiz</a></nav></div></section>
 <section class="view" id="v-quiz"><div class="band txt a"><h1>Quiz</h1><p>Random multiple-choice questions from all chapters. The exam gives you about 4 minutes per question and takes no points off for wrong answers.</p><p><button type="button" id="new">New 10-question quiz</button> <button type="button" id="new30">Practice exam: 30 questions</button></p><div id="qz"></div><p id="score" aria-live="polite"></p></div></section>
-<section class="view" id="v-formulas"><div class="band txt a"><h1>Formula list</h1><p>Only handwritten notes are allowed, so copy what you need by hand. Writing it out also helps you remember it.</p>
+<section class="view" id="v-formulas"><div class="band txt a"><h1>Formula list</h1><p>Only handwritten notes are allowed, so copy what you need by hand. Writing it out also helps you remember it. Each formula has a worked example under it.</p>
 <div class="scroll"><table>
 <thead>
 <tr class="header">
@@ -2181,75 +2182,75 @@ summary{cursor:pointer;font-weight:600;color:var(--k,var(--a));min-height:44px;d
 <tbody>
 <tr class="odd">
 <td>Economic profit</td>
-<td>Revenue − accounting cost − opportunity cost</td>
+<td>Revenue − accounting cost − opportunity cost<span class="eg"><b>Example</b> A shop has revenue 100,000 and accounting costs 70,000. The owner gave up a job paying 50,000. Economic profit = 100,000 − 70,000 − 50,000 = −20,000, so the job was better.</span></td>
 </tr>
 <tr class="even">
 <td>Equilibrium</td>
-<td>QD = QS</td>
+<td>QD = QS<span class="eg"><b>Example</b> Market QD = 100 − 2P, QS = −20 + 4P. 100 − 2P = −20 + 4P, so 120 = 6P, P = 20 and Q = 60.</span></td>
 </tr>
 <tr class="odd">
 <td>Elasticity on a line</td>
-<td>−b × P/Q for demand, m × P/Q for supply</td>
+<td>−b × P/Q for demand, m × P/Q for supply<span class="eg"><b>Example</b> Market QD = 100 − 2P, QS = −20 + 4P at P = 20, Q = 60. Demand: −2 × 20/60 = −0.67. Supply: 4 × 20/60 = 1.33.</span></td>
 </tr>
 <tr class="even">
 <td>Revenue</td>
-<td>Highest where elasticity is −1</td>
+<td>Highest where elasticity is −1<span class="eg"><b>Example</b> QD = 100 − 2P. At P = 25, Q = 50 and elasticity = −2 × 25/50 = −1. Revenue is 25 × 50 = 1,250, the maximum. At P = 20 it is only 1,200.</span></td>
 </tr>
 <tr class="odd">
 <td>CS and PS</td>
-<td>½ × Q × (Pmax − P) and ½ × Q × (P − Pmin)</td>
+<td>½ × Q × (Pmax − P) and ½ × Q × (P − Pmin)<span class="eg"><b>Example</b> Market QD = 100 − 2P, QS = −20 + 4P. P = 20, Q = 60, Pmax = 50, Pmin = 5. CS = ½ × 60 × 30 = 900. PS = ½ × 60 × 15 = 450.</span></td>
 </tr>
 <tr class="even">
 <td>Tax</td>
-<td>PB − PS = t; revenue = t × Q; DWL = ½ × t × ΔQ</td>
+<td>PB − PS = t; revenue = t × Q; DWL = ½ × t × ΔQ<span class="eg"><b>Example</b> Market QD = 100 − 2P, QS = −20 + 4P with a tax t = 6. 100 − 2PB = −20 + 4(PB − 6) gives PB = 24, PS = 18, Q = 52. Revenue = 6 × 52 = 312. Q fell from 60 to 52, so DWL = ½ × 6 × 8 = 24.</span></td>
 </tr>
 <tr class="odd">
 <td>Incidence</td>
-<td>The less elastic side pays more</td>
+<td>The less elastic side pays more<span class="eg"><b>Example</b> Same tax of 6: the price was 20. Buyers now pay 24 (4 more) and sellers keep 18 (2 less). Demand is less elastic (0.67 against 1.33), so buyers pay more of the tax.</span></td>
 </tr>
 <tr class="even">
 <td>Costs</td>
-<td>TC = FC + VC; AC = TC/q; AVC = VC/q; MC = derivative of TC</td>
+<td>TC = FC + VC; AC = TC/q; AVC = VC/q; MC = derivative of TC<span class="eg"><b>Example</b> TC = 32 + 4q + 2q² at q = 5. FC = 32, VC = 20 + 50 = 70, TC = 102. AC = 102/5 = 20.4, AVC = 70/5 = 14, MC = 4 + 4q = 24.</span></td>
 </tr>
 <tr class="odd">
 <td>Competition</td>
-<td>p = MC; shut down if p &lt; min AVC; exit if p &lt; min AC</td>
+<td>p = MC; shut down if p &lt; min AVC; exit if p &lt; min AC<span class="eg"><b>Example</b> TC = 32 + 4q + 2q², p = 24. 4 + 4q = 24 gives q = 5. Min AVC is 4 and min AC is 20, so at p = 24 the firm makes a profit. At p = 12 it stays open in the short run but exits in the long run. At p = 3 it shuts down.</span></td>
 </tr>
 <tr class="even">
 <td>Long run</td>
-<td>p = min AC; N = Q/q*</td>
+<td>p = min AC; N = Q/q*<span class="eg"><b>Example</b> TC = 32 + 4q + 2q² has min AC = 20 at q* = 4, so p = 20. With QD = 1,000 − 10P, Q = 800 and N = 800/4 = 200 firms.</span></td>
 </tr>
 <tr class="odd">
 <td>Monopoly</td>
-<td>p = a − bQ, MR = a − 2bQ, MR = MC, price from demand</td>
+<td>p = a − bQ, MR = a − 2bQ, MR = MC, price from demand<span class="eg"><b>Example</b> p = 100 − 2Q, MC = 20. MR = 100 − 4Q = 20 gives Q = 20. From demand, p = 100 − 40 = 60.</span></td>
 </tr>
 <tr class="even">
 <td>Lerner index</td>
-<td>(p − MC)/p = 1/elasticity (absolute value)</td>
+<td>(p − MC)/p = 1/elasticity (absolute value)<span class="eg"><b>Example</b> Same monopoly: (60 − 20)/60 = 0.67. Check: elasticity = −½ × 60/20 = −1.5, and 1/1.5 = 0.67.</span></td>
 </tr>
 <tr class="odd">
 <td>Natural monopoly</td>
-<td>p = MC makes a loss; p = AC breaks even</td>
+<td>p = MC makes a loss; p = AC breaks even<span class="eg"><b>Example</b> p = 100 − Q, TC = 800 + 10Q. With p = MC = 10, Q = 90 and the loss is 800, the fixed cost. With p = AC, Q = 80 and p = 20, and AC = 800/80 + 10 = 20, so profit is 0.</span></td>
 </tr>
 <tr class="even">
 <td>Cournot, two equal firms</td>
-<td>q = (a − c)/3 each, P = (a + 2c)/3</td>
+<td>P = a − Q: q = (a − c)/3 each, P = (a + 2c)/3<span class="eg"><b>Example</b> P = 100 − Q, c = 10. Each firm makes q = (100 − 10)/3 = 30. Total Q = 60 and P = (100 + 20)/3 = 40. This formula needs a demand slope of 1. For P = a − bQ, use q = (a − c)/3b.</span></td>
 </tr>
 <tr class="odd">
 <td>Externality</td>
-<td>Optimum: SMB = SMC; tax or subsidy = external cost or benefit</td>
+<td>Optimum: SMB = SMC; tax or subsidy = external cost or benefit<span class="eg"><b>Example</b> Demand P = 100 − Q, supply P = 20 + Q, external cost 20 per unit. The market gives Q = 40. Optimum: 100 − Q = 40 + Q gives Q = 30. The tax that gets there is 20.</span></td>
 </tr>
 <tr class="even">
 <td>Public good</td>
-<td>Sum of marginal benefits = MC</td>
+<td>Sum of marginal benefits = MC<span class="eg"><b>Example</b> Two people with marginal benefits 30 − Q and 50 − Q, MC = 40. The sum is 80 − 2Q = 40, so Q = 20.</span></td>
 </tr>
 <tr class="odd">
 <td>Uncertainty</td>
-<td>EV = Σ p × x; EU = Σ p × U(x); risk premium = EV − CE</td>
+<td>EV = Σ p × x; EU = Σ p × U(x); risk premium = EV − CE<span class="eg"><b>Example</b> U = √w, 50% chance of 100, 50% chance of 36. EV = 50 + 18 = 68. EU = ½ × 10 + ½ × 6 = 8. CE = 8² = 64. Risk premium = 68 − 64 = 4.</span></td>
 </tr>
 <tr class="even">
 <td>Derivatives</td>
-<td>(aQ)' = a; (aQ²)' = 2aQ; (a/Q)' = −a/Q²</td>
+<td>(aQ)' = a; (aQ²)' = 2aQ; (a/Q)' = −a/Q²<span class="eg"><b>Example</b> (5Q)′ = 5. (3Q²)′ = 6Q, which is 24 at Q = 4. (20/Q)′ = −20/Q², which is −5 at Q = 2.</span></td>
 </tr>
 </tbody>
 </table></div>
